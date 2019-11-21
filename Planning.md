@@ -7,6 +7,10 @@
 * App for program selection.
 
 ### Implementations
+* Standards
+    - to use only food grade material to store and flow of food materials.
+* General
+    - can use any 3D printing service to get custom designed parts.
 * Funnel control for granular solids:
 
     - For funnel to allow solids, the initial design is to use two servo motors along the trunk of the funnel which act as a open and close valve to allow specific amount of granular solid content through them.
@@ -15,3 +19,4 @@
 
 * For nozzle control of liquid flow
     - solenoid valve to be used for controlling flow of liquids through the nozzle.
+    - mini DC pump (like the ones that circulate water in aquarium).
