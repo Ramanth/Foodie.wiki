@@ -1,6 +1,7 @@
 ### Designing crucial parts
 * Funnel to allow granular solids.
 * Nozzle to allow/control liquids flow.
+* Cups for big solids like cut vegetables.
 * Stirrer to mix the contents homogeneously.
 * Induction power controlling mechanism.
 * App for program selection.
