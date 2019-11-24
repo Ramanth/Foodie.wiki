@@ -14,6 +14,24 @@
     - explore mBlock - the block based coding platform
     - Linear Actuator - https://www.youtube.com/watch?v=GCYF494Gu3w (for linear motion device building)
 
+Greenz 3D Printing Solutions - 4.4
+Bachupally 
+Charminar, Heart
+9152233409
+
+Designocare - 2.8
+Madhapur
+9152889064
+
+3DFY Designing and 3D Printing - 4.6
+KPHB Colony
+Cycles Mobile support
+9152172171
+
+Precise 3D - 4.4
+Chanda Nagar, Venkateshwara Temple
+9152229751
+
 * Funnel control for granular solids:
 
     - For funnel to allow solids, the initial design is to use two servo motors along the trunk of the funnel which act as a open and close valve to allow specific amount of granular solid content through them.
