@@ -10,6 +10,7 @@
 * Standards
     - to use only food grade material to store and flow of food materials.
     - to use glass equipment and find a glass cutting service to make customized models.
+    - containers and parts should be easily and fully cleanable.
 * General
     - can use any 3D printing service to get custom designed parts.
     - explore mBlock - the block based coding platform
